@@ -14,19 +14,19 @@ Paste the LMS gradebook text for your whole batch, pick your name, and get your 
 
 |1. Empty tool|2. Data pasted, name entered|
 |-|-|
-|!\[Empty tool](SS/screenshots/1-empty.png)|!\[Pasted data](SS/screenshots/2-pasted.png)|
+|!\[Empty tool](SS/1-empty.png)|!\[Pasted data](SS/2-pasted.png)|
 
 ## Result
 
 Shows your letter grade, grade point, rank, percentile and the grade cutoffs for the batch.
 
-!\[Result](SS/screenshots/3-result.png)
+!\[Result](SS/3-result.png)
 
 ## Full batch ranking
 
 Expand **Full batch ranking** to see every student's marks, percentage and grade.
 
-!\[Full ranking](SS/screenshots/4-full-ranking.png)
+!\[Full ranking](SS/4-full-ranking.png)
 
 ## How grades are decided
 
