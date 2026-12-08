@@ -2,8 +2,6 @@
 
 Paste the LMS gradebook text for your whole batch, pick your name, and get your estimated grade under relative grading.
 
-Live tool: https://claude.ai/artifact/Q1kNwHmovUsXREGRxp8ZAV
-
 > The screenshots below use **made-up sample students**, not real batch data.
 
 ## How to use
@@ -51,9 +49,6 @@ Expand **Full batch ranking** to see every student's marks, percentage and grade
 
 - The exact rounding at each band boundary is assumed, so results near a cutoff are estimates.
 - Zero scorers are counted in the ranking.
+Note: I have made this using the rules of SIU and SCMS Pune, the rules might change for your college check once before using.
 
-## Files
-
-- `grade-finder.html`: the tool (open in any browser, no install)
-- `sample-lms-data.txt`: fake data in the LMS format, for trying it out
-- `ss/`: images used above
+Imp: This is not an official tool by any university, this is a private project created to estimate the grades. the result it shows is not final. This tool can make mistake, please double check the responses.
