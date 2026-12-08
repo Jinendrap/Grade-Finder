@@ -49,6 +49,7 @@ Expand **Full batch ranking** to see every student's marks, percentage and grade
 
 - The exact rounding at each band boundary is assumed, so results near a cutoff are estimates.
 - Zero scorers are counted in the ranking.
+
 Note: I have made this using the rules of SIU and SCMS Pune, the rules might change for your college check once before using.
 
 Imp: This is not an official tool by any university, this is a private project created to estimate the grades. the result it shows is not final. This tool can make mistake, please double check the responses.
